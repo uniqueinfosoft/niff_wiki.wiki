@@ -8,10 +8,16 @@
 
 # Click Add Course 
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/61344b99-74ae-4688-9987-562dcf213f05)
-# A Modal will appear
+# A modal will appear
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/a74c63c4-d308-4e17-a1e4-ad0ff7bd57b6)
 
-## In this modal type the course name, course code, if the course is monthly based then type the no of months,  if the course is semester based then check the semester checkbox, and enter the no of semester and click on save course
+In this modal type 
+    course name, 
+    course code, 
+    If the course is monthly based then type the no of months,  
+    If the course is semester based then check the semester checkbox  and enter the no of semester 
 
-# If you successfully enter the value youl receive an alert 
+# click on save course
+
+# If you successfully enter the value you will receive an alert 
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/4d077153-a8d4-4f87-a3c7-fbb5382a1393)
