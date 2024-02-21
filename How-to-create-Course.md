@@ -1,7 +1,14 @@
-# Click course tab 
+# Click Course tab 
 
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/d71584c3-9ad1-46ae-b897-abf3b401c5dd)
  
-# and select course Manager
+# Select Course Manager
 
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/f68761ce-c2d0-4ed9-9534-44a992eb7f85)
+
+# Click Add Course 
+![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/61344b99-74ae-4688-9987-562dcf213f05)
+# A Modal will appear
+![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/a74c63c4-d308-4e17-a1e4-ad0ff7bd57b6)
+
+## In this modal type the course name, course code,if the course is monthly based then type the no of months,  if the course is semester based then check the semester checkbox, and enter the no of semester and click on save course
