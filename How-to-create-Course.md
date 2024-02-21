@@ -11,4 +11,7 @@
 # A Modal will appear
 ![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/a74c63c4-d308-4e17-a1e4-ad0ff7bd57b6)
 
-## In this modal type the course name, course code,if the course is monthly based then type the no of months,  if the course is semester based then check the semester checkbox, and enter the no of semester and click on save course
+## In this modal type the course name, course code, if the course is monthly based then type the no of months,  if the course is semester based then check the semester checkbox, and enter the no of semester and click on save course
+
+# If you successfully enter the value youl receive an alert 
+![image](https://github.com/uniqueinfosoft/niff_wiki/assets/57821446/4d077153-a8d4-4f87-a3c7-fbb5382a1393)
